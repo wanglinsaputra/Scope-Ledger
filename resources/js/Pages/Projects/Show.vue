@@ -7,7 +7,7 @@ import { computed, onMounted, ref, watch } from 'vue';
 
 const { t } = useI18n();
 
-const props = defineProps({ project: Object, isPro: Boolean, currencies: Array });
+const props = defineProps({ project: Object, isPro: Boolean });
 
 const { auth, locale } = usePage().props;
 const uiLocale = locale || auth.user?.locale || 'en';

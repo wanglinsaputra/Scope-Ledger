@@ -26,7 +26,7 @@ class SettingsController extends Controller
     {
         $data = $request->validate([
             'currency' => ['required', Rule::in(array_keys(config('currencies')))],
-            'locale' => 'required|string|max:64',
+            'locale' => ['required', Rule::in(['en', 'id'])],
         ]);
 
         $request->user()->update([

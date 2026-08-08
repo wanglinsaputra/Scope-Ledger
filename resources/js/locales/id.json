@@ -33,7 +33,14 @@
         "creating": "Membuat…",
         "already_registered": "Sudah punya akun?",
         "confirm": "Konfirmasi",
-        "reset_password": "Atur Ulang Kata Sandi"
+        "reset_password": "Atur Ulang Kata Sandi",
+        "email_verification": "Verifikasi Email",
+        "verify_intro": "Terima kasih sudah mendaftar! Sebelum memulai, mohon verifikasi alamat email Anda dengan mengklik tautan yang baru kami kirim. Jika email tidak diterima, kami akan kirim lagi.",
+        "verify_sent": "Tautan verifikasi baru telah dikirim ke email Anda.",
+        "resend_verification": "Kirim Ulang Email Verifikasi",
+        "forgot_intro": "Lupa kata sandi? Tidak masalah. Beri tahu kami alamat email Anda, kami akan mengirimkan tautan atur ulang kata sandi.",
+        "email_reset_link": "Kirim Tautan Atur Ulang",
+        "confirm_intro": "Ini area aman aplikasi. Mohon konfirmasi kata sandi Anda sebelum melanjutkan."
     },
     "landing": {
         "for_fixed": "Untuk klien harga tetap & retainer",

@@ -45,7 +45,6 @@ class ProjectController extends Controller
 
         return Inertia::render('Projects/Show', [
             'project' => $project->load('logItems'),
-            'currencies' => array_keys(config('currencies')),
             'isPro' => $request->user()->isPro(),
         ]);
     }
