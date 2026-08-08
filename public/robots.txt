@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /projects
+Disallow: /profile
+
+Sitemap: https://scope-ledger.example.com/sitemap.xml
